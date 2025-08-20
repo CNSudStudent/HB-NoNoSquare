@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cnsud\\Documents\\Unity Projects (for creation)\\HB - NoNoSquare\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{413EB9DF-48E6-4F90-0481-864BFAC3BAAD}|Assembly-CSharp.csproj|c:\\users\\cnsud\\documents\\unity projects (for creation)\\hb - nonosquare\\assets\\scripts\\spawnobjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{413EB9DF-48E6-4F90-0481-864BFAC3BAAD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnobjects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{413EB9DF-48E6-4F90-0481-864BFAC3BAAD}|Assembly-CSharp.csproj|C:\\Users\\cnsud\\Documents\\Unity Projects (for creation)\\HB - NoNoSquare\\assets\\scripts\\gamecontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{413EB9DF-48E6-4F90-0481-864BFAC3BAAD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamecontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{413EB9DF-48E6-4F90-0481-864BFAC3BAAD}|Assembly-CSharp.csproj|C:\\Users\\cnsud\\Documents\\Unity Projects (for creation)\\HB - NoNoSquare\\assets\\scripts\\playercontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{413EB9DF-48E6-4F90-0481-864BFAC3BAAD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SpawnObjects.cs",
+              "DocumentMoniker": "C:\\Users\\cnsud\\Documents\\Unity Projects (for creation)\\HB - NoNoSquare\\Assets\\Scripts\\SpawnObjects.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnObjects.cs",
+              "ToolTip": "C:\\Users\\cnsud\\Documents\\Unity Projects (for creation)\\HB - NoNoSquare\\Assets\\Scripts\\SpawnObjects.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnObjects.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T15:58:40.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameControls.cs",
+              "DocumentMoniker": "C:\\Users\\cnsud\\Documents\\Unity Projects (for creation)\\HB - NoNoSquare\\Assets\\Scripts\\GameControls.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameControls.cs",
+              "ToolTip": "C:\\Users\\cnsud\\Documents\\Unity Projects (for creation)\\HB - NoNoSquare\\Assets\\Scripts\\GameControls.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameControls.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T15:15:53.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerControls.cs",
+              "DocumentMoniker": "C:\\Users\\cnsud\\Documents\\Unity Projects (for creation)\\HB - NoNoSquare\\Assets\\Scripts\\PlayerControls.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerControls.cs",
+              "ToolTip": "C:\\Users\\cnsud\\Documents\\Unity Projects (for creation)\\HB - NoNoSquare\\Assets\\Scripts\\PlayerControls.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerControls.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T15:09:44.227Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
